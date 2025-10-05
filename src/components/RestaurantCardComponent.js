@@ -1,12 +1,12 @@
 const RestaurantCardComponent = (props) => {
-  const { name, cuisine, rating, costForTwo, image } = props.restaurant;
+  const { address, restaurantName, type, parkingLot, image } = props.restaurant;
   return (
     <div className="restaurant-card">
-      <img src={image} alt={name} />
-      <h2>{name}</h2>
-      <p>{cuisine}</p>
-      <p>{rating}</p>
-      <p>{costForTwo}</p>
+      {/* <img src={image} alt={restaurantName} /> */}
+      <h2>{restaurantName}</h2>
+      <p>{address}</p>
+      <p>{type}</p>
+      <p>{parkingLot ? <span>Parking Available</span> : <span>No Parking</span>}</p>
     </div>
   );
 };

@@ -1,3 +1,46 @@
+.shimmer-card {
+    position: relative;
+    background-color: #f6f7f8;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    width: 100%;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.shimmer-image {
+    width: 100%;
+    height: 150px;
+    background: linear-gradient(90deg, #ececec 25%, #f3f3f3 50%, #ececec 75%);
+    border-radius: 4px;
+    margin-bottom: 10px;
+    animation: shimmer 1.5s infinite linear;
+}
+.shimmer-title {
+    width: 60%;
+    height: 20px;
+    margin: 10px 0;
+    background: linear-gradient(90deg, #ececec 25%, #f3f3f3 50%, #ececec 75%);
+    border-radius: 4px;
+    animation: shimmer 1.5s infinite linear;
+}
+.shimmer-text {
+    width: 80%;
+    height: 15px;
+    margin: 5px 0;
+    background: linear-gradient(90deg, #ececec 25%, #f3f3f3 50%, #ececec 75%);
+    border-radius: 4px;
+    animation: shimmer 1.5s infinite linear;
+}
+@keyframes shimmer {
+    0% { background-position: -400px 0; }
+    100% { background-position: 400px 0; }
+}
 #heading {
     color: blue;
     text-align: center;
@@ -79,4 +122,14 @@ body {
 }
 .nav-items ul li:hover {    
     text-decoration: underline;
+}
+.blank-card{
+        text-align: center;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    box-shadow: 0 2px 5px #0000001a;
+    width: 285px;
+    height: 161px;
 }
